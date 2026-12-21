@@ -691,3 +691,4 @@ zzznav,https://zzznav.com,zzznav.com,,,,未知,,,未知,中转站,,,,AI API中�
 非线智能API,https://www.nonelinear.com/,www.nonelinear.com,,,,未知,,,未知,中转站,,,,三协议原生支持，480+模型，99.99% SLA，企业级首选,1,aisitenav,
 面壁智能,https://modelbest.cn/,modelbest.cn,,,,未知,,,未知,官方,,,,面壁智能 MiniCPM，端侧小模型性能领先,1,aisitenav,
 鹰鹰小铺,https://yingying.shop,yingying.shop,,,,未知,,,未知,中转站,,,,API中转站,1,search-engine,
+Ace Data Cloud,https://platform.acedata.cloud/,platform.acedata.cloud,GPT,,,未知,,,未知,聚合平台,,,,提供 OpenAI 兼容对话与图像、音频、视频 API；按用量计费。,1,https://docs.acedata.cloud/en/authentication,已核对官网和接口文档；未检测 API 可用率、延迟或直连
